@@ -6,7 +6,7 @@ This project helps users manage their daily expenses, calculate spending, and ke
 
 ## 🚀 Live Demo
 
-[View Live Demo]()
+[View Live Demo](https://tanwar-ankit.github.io/javascript-expense-tracker/)
 
 ## ✨ Features
 
@@ -31,11 +31,15 @@ This project helps users manage their daily expenses, calculate spending, and ke
 * **LocalStorage** – Persistent expense data
 
 ## 📸 Preview
-📸 Screenshots
-Dashboard%form
-dashboard (2).png
-Expense Table
-expense-table.png
+## 📸 Screenshots
+
+### Dashboard & Expense Form
+
+![Dashboard and Expense Form](screenshots/dashboard(2).png)
+
+### Expense Table
+
+![Expense Table](screenshots/expense-table.png)
 
 ## 📂 Project Structure
 
