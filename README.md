@@ -35,7 +35,7 @@ This project helps users manage their daily expenses, calculate spending, and ke
 
 ### Dashboard & Expense Form
 
-![Dashboard and Expense Form](screenshots/dashboard(2).png)
+![Dashboard and Expense Form](screenshots/dashboard.png)
 
 ### Expense Table
 
